@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #eef1f5;
+    color: #222;
+    line-height: 1.6;
+    padding: 32px 16px;
+  }
+  
+  h1 {
+    font-family: Georgia, "Times New Roman", serif; 
+    font-size: 36px;                                
+    font-weight: 700;                               
+    font-style: italic;                             
+    text-align: center;                            
+    color: #1b4965;
+    margin-bottom: 24px;
+  }
+  
+  .profil {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #1b4965; 
+    color: #ffffff;            
+    padding: 28px;
+    border-radius: 10px;
+  }
+  
+  #nama {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .jurusan {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+  
+  .jurusan span {
+    background-color: #fbc531;
+    color: #1b4965;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  
+  .deskripsi {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: justify;
+    margin-bottom: 18px;
+  }
+  
+  .profil h3 {
+    font-size: 20px;
+    text-align: left;
+    margin: 16px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #62b6cb;
+  }
+  
+  .info {
+    list-style-type: square;
+    padding-left: 24px;
+  }
+  
+  .info li {
+    padding: 4px 0;
+  }
+  
+  .info li::marker {
+    color: #fbc531;
+  }
+  
+  .info strong {
+    color: #bee9e8;
+  }
+  
+  .hobi {
+    list-style-type: decimal;
+    padding-left: 24px;
+  }
+  
+  .hobi li:hover {
+    color: #fbc531;
+  }
