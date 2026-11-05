@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - AdhiNime</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profil.css">
+</head>
+<body>
+
+    <div id="header"></div>
+
+    <main class="profil-page">
+
+        <section class="profil-header">
+            <h1>Profil Saya</h1>
+            <p>Kelola informasi akun dan lihat anime favoritmu dalam satu tempat.</p>
+        </section>
+
+        <section class="profil-grid">
+
+            <!-- Kiri: info akun -->
+            <aside class="profil-card">
+                <img class="avatar" src="https://i.redd.it/bsws2ehicdjg1.jpg" alt="Foto profil">
+                <h2 id="nama-profil">Adhi</h2>
+                <p class="role">Admin</p>
+                <span class="badge-title">Wibu Sepuh</span>
+
+                <div class="info-list">
+                    <div><small>Username</small><strong>PussKanae</strong></div>
+                    <div><small>Email</small><strong>adhipuspo@gmail.com</strong></div>
+                    <div><small>Bergabung Sejak</small><strong>Oktober 2026</strong></div>
+                </div>
+
+                <button class="btn-edit" id="btn-edit">Edit Profil</button>
+
+                <!-- Form edit (awalnya tersembunyi) -->
+                <div id="form-edit">
+                    <input type="text" id="input-nama" placeholder="Nama baru">
+                    <button class="btn-edit" id="btn-save">Simpan</button>
+                </div>
+            </aside>
+
+            <!-- Kanan -->
+            <div class="profil-right">
+
+                <div class="stat-grid">
+                    <div class="stat-box"><p>Anime Ditonton</p><strong>24</strong></div>
+                    <div class="stat-box"><p>Watchlist</p><strong>12</strong></div>
+                    <div class="stat-box"><p>Favorit</p><strong>8</strong></div>
+                </div>
+
+                <div class="profil-box">
+                    <h2>Anime Favorit</h2>
+
+                    <div class="fav-item">
+                        <img src="asset/img/kusuriya.jpg" alt="Kusuriya">
+                        <div><h3>Kusuriya no Hitorigoto</h3><p>Drama • Mystery</p></div>
+                        <span class="fav-rating">★ 8.9</span>
+                    </div>
+
+                    <div class="fav-item">
+                        <img src="asset/img/oshi.jpg" alt="Oshi No Ko">
+                        <div><h3>Oshi No Ko</h3><p>Drama • Reincarnation</p></div>
+                        <span class="fav-rating">★ 8.6</span>
+                    </div>
+                </div>
+
+                <div class="profil-box">
+                    <h2>Pengaturan Akun</h2>
+
+                    <a href="#" class="setting-item">
+                        <div>Informasi Pribadi<small>Perbarui informasi profil</small></div>
+                        <span>→</span>
+                    </a>
+                    <a href="#" class="setting-item">
+                        <div>Preferensi Anime<small>Atur genre yang kamu sukai</small></div>
+                        <span>→</span>
+                    </a>
+                    <a href="#" class="setting-item">
+                        <div>Privasi Akun<small>Kelola preferensi privasi</small></div>
+                        <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

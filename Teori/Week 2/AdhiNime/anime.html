@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime - AdhiNime</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/anime.css">
+</head>
+<body>
+
+    <div id="header"></div>
+
+    <main class="anime-page">
+
+        <section class="anime-header">
+            <div>
+                <h1>Explore Anime</h1>
+                <p>
+                    Temukan anime favoritmu dari berbagai genre,
+                    mulai dari anime terbaru hingga anime klasik.
+                </p>
+            </div>
+
+            <div class="anime-search">
+                <input type="text" id="search" placeholder="Search anime...">
+            </div>
+        </section>
+
+        <!-- Tombol filter: data-genre harus sama dengan data-genre di kartu -->
+        <section class="anime-filter">
+            <button class="filter-active" data-genre="All">All</button>
+            <button data-genre="Action">Action</button>
+            <button data-genre="Adventure">Adventure</button>
+            <button data-genre="Comedy">Comedy</button>
+            <button data-genre="Drama">Drama</button>
+            <button data-genre="Fantasy">Fantasy</button>
+            <button data-genre="Romance">Romance</button>
+            <button data-genre="Supernatural">Supernatural</button>
+        </section>
+
+        <div class="anime-list-header">
+            <h2>All Anime</h2>
+            <select id="sort">
+                <option value="popular">Sort: Popular</option>
+                <option value="rating">Sort: Rating</option>
+                <option value="az">Sort: A-Z</option>
+            </select>
+        </div>
+
+        <section class="anime-catalog" id="catalog">
+
+            <article class="anime-item" data-genre="Drama Mystery Historical" data-rating="8.6" data-no="1">
+                <div class="catalog-poster">
+                    <img src="asset/img/kusuriya.jpg" alt="The Apothecary Diaries">
+                    <span class="status new">NEW</span>
+                    <span class="episode-badge">EP 12</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Kusuriya no Hitorigoto Season 3</h3>
+                    <div class="rating"><span>⭐ 8.6</span><span>12 EP</span></div>
+                    <p>Drama • Mystery • Historical</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Action Adventure" data-rating="8.7" data-no="2">
+                <div class="catalog-poster">
+                    <img src="asset/img/onepiece.jpg" alt="One Piece">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 1180</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>One Piece</h3>
+                    <div class="rating"><span>⭐ 8.7</span><span>1180 EP</span></div>
+                    <p>Action • Adventure</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Drama Supernatural" data-rating="8.6" data-no="3">
+                <div class="catalog-poster">
+                    <img src="asset/img/oshi.jpg" alt="Oshi No Ko">
+                    <span class="status completed">TAMAT</span>
+                    <span class="episode-badge">EP 11</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Oshi No Ko Season 3</h3>
+                    <div class="rating"><span>⭐ 8.6</span><span>11 EP</span></div>
+                    <p>Drama • Supernatural</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Adventure Fantasy" data-rating="8.8" data-no="4">
+                <div class="catalog-poster">
+                    <img src="asset/img/sousou.jpg" alt="Frieren">
+                    <span class="status completed">TAMAT</span>
+                    <span class="episode-badge">EP 10</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Sousou no Frieren Season 2</h3>
+                    <div class="rating"><span>⭐ 8.8</span><span>10 EP</span></div>
+                    <p>Adventure • Fantasy</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Romance" data-rating="8.2" data-no="5">
+                <div class="catalog-poster">
+                    <img src="asset/img/super.jpg" alt="Super no Ura de Yani Suu Futari">
+                    <span class="status completed">TAMAT</span>
+                    <span class="episode-badge">EP 12</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Super no Ura de Yani Suu Futari</h3>
+                    <div class="rating"><span>⭐ 8.2</span><span>12 EP</span></div>
+                    <p>Romance • Seinen</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Comedy Mystery" data-rating="0" data-no="6">
+                <div class="catalog-poster">
+                    <img src="asset/img/tantei.jpg" alt="Tantei wa Mou, Shindeiru">
+                    <span class="status upcoming">SOON</span>
+                    <span class="episode-badge">Not yet aired</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Tantei wa Mou, Shindeiru Season 2</h3>
+                    <div class="rating"><span>⭐ N/A</span><span>-</span></div>
+                    <p>Comedy • Mystery</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Action Fantasy" data-rating="8.8" data-no="7">
+                <div class="catalog-poster">
+                    <img src="asset/img/solo-leveling.jpg" alt="Solo Leveling">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 25</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Solo Leveling</h3>
+                    <div class="rating"><span>⭐ 8.8</span><span>25 EP</span></div>
+                    <p>Action • Fantasy</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Action Supernatural" data-rating="8.6" data-no="8">
+                <div class="catalog-poster">
+                    <img src="asset/img/jujutsu-kaisen.jpg" alt="Jujutsu Kaisen">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 47</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Jujutsu Kaisen</h3>
+                    <div class="rating"><span>⭐ 8.6</span><span>47 EP</span></div>
+                    <p>Action • Supernatural</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Action Fantasy" data-rating="8.7" data-no="9">
+                <div class="catalog-poster">
+                    <img src="asset/img/demon-slayer.jpg" alt="Demon Slayer">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 63</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Demon Slayer</h3>
+                    <div class="rating"><span>⭐ 8.7</span><span>63 EP</span></div>
+                    <p>Action • Fantasy</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Comedy Action" data-rating="8.5" data-no="10">
+                <div class="catalog-poster">
+                    <img src="asset/img/spyxfamily.jpg" alt="Spy x Family">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 37</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Spy x Family</h3>
+                    <div class="rating"><span>⭐ 8.5</span><span>37 EP</span></div>
+                    <p>Comedy • Action</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Comedy Drama" data-rating="8.8" data-no="11">
+                <div class="catalog-poster">
+                    <img src="asset/img/haikyu.jpg" alt="Haikyuu">
+                    <span class="status completed">TAMAT</span>
+                    <span class="episode-badge">EP 85</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Haikyuu!!</h3>
+                    <div class="rating"><span>⭐ 8.8</span><span>85 EP</span></div>
+                    <p>Sports • Comedy • Drama</p>
+                </div>
+            </article>
+
+            <article class="anime-item" data-genre="Action Adventure Fantasy" data-rating="8.2" data-no="12">
+                <div class="catalog-poster">
+                    <img src="asset/img/bleach.jpg" alt="Bleach">
+                    <span class="status ongoing">ONGOING</span>
+                    <span class="episode-badge">EP 366</span>
+                </div>
+                <div class="catalog-info">
+                    <h3>Bleach</h3>
+                    <div class="rating"><span>⭐ 8.2</span><span>366 EP</span></div>
+                    <p>Action • Adventure • Fantasy</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+/* ===== Reset & Pengaturan Dasar ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 20px;
+    line-height: 1.6;
+
+    /* Layout 2 kolom: sidebar kiri, konten kanan */
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-areas:
+        "header  header"
+        "sidebar content"
+        "footer  footer";
+    gap: 20px;
+}
+
+/* Garis pemisah disembunyikan karena layout sudah dipisah oleh grid */
+hr {
+    display: none;
+}
+
+/* ===== Header ===== */
+#header {
+    grid-area: header;
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+#header h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+#header p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* ===== Sidebar (kiri) ===== */
+#sidebar {
+    grid-area: sidebar;
+    align-self: start;
+    position: sticky;
+    top: 20px;
+    background: linear-gradient(180deg, #2c3e50 0%, #1f2d3a 100%);
+    padding: 20px 15px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(44, 62, 80, 0.3);
+    overflow: hidden;
+}
+
+/* Garis warna di bagian atas sidebar */
+#sidebar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #3498db, #1abc9c, #f1c40f);
+}
+
+#sidebar h3 {
+    margin: 8px 0 18px;
+    padding-bottom: 12px;
+    color: #fff;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#sidebar br {
+    display: none;
+}
+
+#sidebar a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    color: #cfd8e3;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+/* Ikon tiap menu (tanpa perlu mengubah HTML) */
+#sidebar a::before {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    font-size: 1.1rem;
+    transition: all 0.25s ease;
+}
+
+#sidebar a[href="index.html"]::before      { content: "🏠"; }
+#sidebar a[href="galeri.html"]::before     { content: "🖼️"; }
+#sidebar a[href="registrasi.html"]::before { content: "📝"; }
+#sidebar a[href="member.html"]::before     { content: "👥"; }
+
+/* Hover: menu bergeser sedikit dan menyala */
+#sidebar a:hover {
+    background-color: rgba(52, 152, 219, 0.25);
+    color: #fff;
+    transform: translateX(6px);
+    text-decoration: none;
+}
+
+#sidebar a:hover::before {
+    background-color: #3498db;
+    transform: rotate(-8deg) scale(1.1);
+}
+
+/* Menu aktif */
+#sidebar a.active {
+    background: linear-gradient(90deg, #3498db, #2980b9);
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.45);
+}
+
+#sidebar a.active::before {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Tanda panah kecil di kanan untuk menu aktif */
+#sidebar a.active::after {
+    content: "›";
+    position: absolute;
+    right: 14px;
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+/* ===== Konten (kanan) ===== */
+#content {
+    grid-area: content;
+    background-color: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+#content h2 {
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+#content h3 {
+    color: #34495e;
+    margin-top: 25px;
+}
+
+#content ul {
+    padding-left: 25px;
+}
+
+#content li {
+    margin-bottom: 5px;
+}
+
+/* ===== Tabel ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 400px;
+}
+
+th, td {
+    border: 1px solid #ccd1d9;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #3498db;
+    color: #fff;
+}
+
+tr:nth-child(even) td {
+    background-color: #f2f6fa;
+}
+
+tr:hover td {
+    background-color: #e3f0fb;
+}
+
+/* ===== Gambar ===== */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #dfe4ea;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Footer ===== */
+#footer {
+    grid-area: footer;
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    border-top: 2px solid #dfe4ea;
+    padding-top: 15px;
+}
+
+#footer p {
+    margin: 4px 0;
+}
+
+/* ===== Responsif: di layar kecil sidebar pindah ke atas ===== */
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "content"
+            "footer";
+    }
+
+    #header h1 {
+        font-size: 1.5rem;
+    }
+
+    #sidebar {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    #sidebar h3 {
+        width: 100%;
+    }
+
+    #sidebar a {
+        margin-bottom: 0;
+        padding: 8px 12px;
+    }
+
+    #sidebar a:hover {
+        transform: none;
+    }
+
+    table {
+        max-width: 100%;
+    }
+}

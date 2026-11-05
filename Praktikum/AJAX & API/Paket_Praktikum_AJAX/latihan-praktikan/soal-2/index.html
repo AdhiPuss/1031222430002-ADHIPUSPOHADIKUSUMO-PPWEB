@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soal 2 - Pengelolaan Data Peserta</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Pengelolaan Data Peserta</h1>
+
+    <section>
+        <h2>Daftar Peserta</h2>
+
+        <button id="btnMuat">Muat Data Peserta</button>
+        <button id="btnReload">Muat Ulang</button>
+        <button id="btnBatal" disabled>Batalkan Request</button>
+
+        <p id="status">Belum ada data yang dimuat.</p>
+
+        <div id="daftarPeserta"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Tambah Peserta Baru</h2>
+
+        <form id="formPeserta">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Masukkan email" required>
+
+            <button type="submit" id="btnKirim">
+                Daftarkan Peserta
+            </button>
+        </form>
+
+        <p id="statusPOST"></p>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Soal 1 - Praktikum</title>
+    
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <h1>Portal Informasi Praktikum</h1>
+
+    <hr>
+
+    <!-- Bagian Catatan Praktikan -->
+    <h2>Catatan Praktikan</h2>
+
+    <label for="catatan">Masukkan catatan:</label>
+    <input type="text" id="catatan" placeholder="Tulis catatan di sini">
+
+    <h3>Hitungan: <span id="hitungan">0</span></h3>
+
+    <button id="tambahHitungan">Tambah hitungan</button>
+
+    <p>Waktu halaman pertama dibuka:</p>
+    <p id="waktuAwal"></p>
+
+    <hr>
+
+    <!-- Bagian Pengumuman -->
+    <h2>Pengumuman Praktikum</h2>
+
+    <button id="muatPengumuman">Muat pengumuman</button>
+
+    <pre id="hasilPengumuman">
+        Pengumuman belum dimuat.
+    </pre>
+
+    <hr>
+
+    <!-- Bagian Direktori Peserta -->
+    <h2>Direktori Peserta</h2>
+
+    <label for="sumber">Pilih sumber data:</label>
+
+    <select id="sumber">
+        <option value="mock">Mock lokal</option>
+        <option value="eksternal">JSONPlaceholder</option>
+    </select>
+
+    <button id="ambilPeserta">Ambil peserta</button>
+
+    <p id="statusPeserta">Belum ada data peserta.</p>
+
+    <h3>Daftar Peserta</h3>
+
+    <ul id="daftarPeserta"></ul>
+
+    <!-- Memanggil JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>
+```

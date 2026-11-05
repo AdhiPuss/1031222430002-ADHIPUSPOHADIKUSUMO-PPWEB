@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genre - AdhiNime</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/genre.css">
+</head>
+<body>
+
+    <div id="header"></div>
+
+    <main class="genre-page">
+
+        <section class="genre-header">
+            <span class="section-label">BROWSE</span>
+            <h1>Browse by Genre</h1>
+            <p>Klik genre favoritmu untuk melihat anime di dalamnya.</p>
+        </section>
+
+        <!-- Kartu genre: data-genre harus sama dengan data-genre di kartu anime -->
+        <section class="genre-section">
+            <div class="genre-grid" id="genre-list">
+
+                <a href="#" class="genre-card" data-genre="Action">
+                    <div class="genre-icon">⚔️</div>
+                    <div><h2>Action</h2><p>Pertarungan seru</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Adventure">
+                    <div class="genre-icon">🧭</div>
+                    <div><h2>Adventure</h2><p>Petualangan epik</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Comedy">
+                    <div class="genre-icon">😂</div>
+                    <div><h2>Comedy</h2><p>Penuh tawa</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Drama">
+                    <div class="genre-icon">🎭</div>
+                    <div><h2>Drama</h2><p>Cerita menyentuh</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Fantasy">
+                    <div class="genre-icon">✨</div>
+                    <div><h2>Fantasy</h2><p>Dunia ajaib</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Romance">
+                    <div class="genre-icon">💗</div>
+                    <div><h2>Romance</h2><p>Kisah cinta</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Mystery">
+                    <div class="genre-icon">🔎</div>
+                    <div><h2>Mystery</h2><p>Penuh teka-teki</p></div>
+                    <span>→</span>
+                </a>
+
+                <a href="#" class="genre-card" data-genre="Supernatural">
+                    <div class="genre-icon">👻</div>
+                    <div><h2>Supernatural</h2><p>Kekuatan gaib</p></div>
+                    <span>→</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="popular-genre">
+            <div class="section-title">
+                <div>
+                    <span class="section-label">ANIME LIST</span>
+                    <h2 id="genre-title">Semua Anime</h2>
+                </div>
+                <a href="#" id="show-all">Tampilkan semua</a>
+            </div>
+
+            <div class="anime-row">
+
+                <div class="genre-anime-card" data-genre="Drama Mystery">
+                    <div class="anime-poster"><img src="asset/img/kusuriya.jpg" alt="Kusuriya"><span>EP 12</span></div>
+                    <h4>Kusuriya no Hitorigoto</h4>
+                    <p>Drama • Mystery</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Action Adventure">
+                    <div class="anime-poster"><img src="asset/img/onepiece.jpg" alt="One Piece"><span>EP 1180</span></div>
+                    <h4>One Piece</h4>
+                    <p>Action • Adventure</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Drama Supernatural">
+                    <div class="anime-poster"><img src="asset/img/oshi.jpg" alt="Oshi No Ko"><span>EP 11</span></div>
+                    <h4>Oshi No Ko</h4>
+                    <p>Drama • Supernatural</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Adventure Fantasy Drama">
+                    <div class="anime-poster"><img src="asset/img/sousou.jpg" alt="Frieren"><span>EP 10</span></div>
+                    <h4>Sousou no Frieren</h4>
+                    <p>Adventure • Fantasy</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Romance">
+                    <div class="anime-poster"><img src="asset/img/super.jpg" alt="Super no Ura"><span>EP 12</span></div>
+                    <h4>Super no Ura de Yani Suu Futari</h4>
+                    <p>Romance • Seinen</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Comedy Mystery">
+                    <div class="anime-poster"><img src="asset/img/tantei.jpg" alt="Tantei"><span>Not yet aired</span></div>
+                    <h4>Tantei wa Mou, Shindeiru</h4>
+                    <p>Comedy • Mystery</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Action Fantasy">
+                    <div class="anime-poster"><img src="asset/img/solo-leveling.jpg" alt="Solo Leveling"><span>EP 25</span></div>
+                    <h4>Solo Leveling</h4>
+                    <p>Action • Fantasy</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Action Fantasy">
+                    <div class="anime-poster"><img src="asset/img/demon-slayer.jpg" alt="Demon Slayer"><span>EP 63</span></div>
+                    <h4>Demon Slayer</h4>
+                    <p>Action • Fantasy</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Comedy Action">
+                    <div class="anime-poster"><img src="asset/img/spyxfamily.jpg" alt="Spy x Family"><span>EP 37</span></div>
+                    <h4>Spy x Family</h4>
+                    <p>Comedy • Action</p>
+                </div>
+
+                <div class="genre-anime-card" data-genre="Comedy Drama">
+                    <div class="anime-poster"><img src="asset/img/haikyu.jpg" alt="Haikyuu"><span>EP 85</span></div>
+                    <h4>Haikyuu!!</h4>
+                    <p>Sports • Comedy</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
